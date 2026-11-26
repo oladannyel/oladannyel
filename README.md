@@ -8,7 +8,7 @@ Most senior PMs hand a spec to engineering. I own the architecture decision reco
 quality gate, the contract tests and the deploy — which is why the teams I work with trust
 the specs I write.
 
-## What I'm building at Wakanow Group
+## What I've built
 
 **Supplier and partner distribution platforms.** One portal suppliers list four inventory
 types through, and one frozen, versioned API partners sell all four from — schema-first
@@ -38,8 +38,9 @@ unit, integration, contract and end-to-end — and a public contract is never br
 feature. Where a rule about money, security or permissions is missing, I stop and ask rather
 than invent one.
 
-Before Wakanow: Head of Product at **SparkPay** (**20x user growth in 10 months** at **99%
-uptime**), and a **$7M+ client portfolio** at **Crowdbotics** across four regions.
+Alongside the build record: Head of Product at **SparkPay**, where I drove **20x user
+growth in 10 months** at **99% uptime**, and a **$7M+ client portfolio** at **Crowdbotics**,
+directing engineering, UX and QA across four regions.
 
 **[Portfolio](https://dan-portfolio-wine.vercel.app)** · **[LinkedIn](https://linkedin.com/in/daniel-olaniyan-11225192)** · **[adeydan05@gmail.com](mailto:adeydan05@gmail.com)**
 
